@@ -1,0 +1,6 @@
+Хочеш автентичний шрифт у стилі Persona 3 Reload?
+Можеш встановити пакет в Arch Linux:
+  sudo pacman -S ttf-roboto-mono noto-fonts ttf-montserrat
+або скопіюй потрібний font-файл сюди і вкажи його назву в theme.conf:
+  fontFamily=Montserrat
+  # або Roboto Condensed / Poppins / FOT-Rodin Pro
